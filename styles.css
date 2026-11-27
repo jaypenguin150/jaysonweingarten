@@ -216,6 +216,21 @@ img {
   margin-bottom: 1.5rem;
 }
 
+.professional-name {
+  color: var(--laker-purple);
+}
+
+.service-details {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--text-muted);
+}
+
+.service-details li {
+  margin-bottom: 0.5rem;
+}
+
 /* Service cards */
 .services-grid {
   display: grid;
@@ -309,6 +324,16 @@ img {
   font-size: 0.9rem;
   color: var(--text-muted);
   margin-bottom: 0.6rem;
+}
+
+.commentary-areas {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  color: var(--text-muted);
+}
+
+.commentary-areas li {
+  margin-bottom: 0.4rem;
 }
 
 /* Footer */
